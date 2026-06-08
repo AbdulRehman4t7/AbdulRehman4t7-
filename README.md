@@ -2,7 +2,6 @@
 
 🎓 Final Year BSE Student @ COMSATS University Islamabad – Vehari Campus  
 💻 **Full Stack Developer** | MERN · Next.js · TypeScript · Supabase  
-🚀 Building: **Doctor Hub** · **CineGold** · **AdFlow Pro**  
 📍 Burewala, Punjab, Pakistan
 
 ---
@@ -35,13 +34,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdulRehman4t7&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRehman4t7&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
+![Streak](https://streak-stats.demolab.com/?user=AbdulRehman4t7&theme=dark&hide_border=true)
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulRehman4t7&theme=dark&hide_border=true" alt="GitHub Streak" />

@@ -33,9 +33,6 @@
 ---
 
 ## 📊 GitHub Stats
-
-![Streak](https://streak-stats.demolab.com/?user=AbdulRehman4t7&theme=dark&hide_border=true)
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulRehman4t7&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
